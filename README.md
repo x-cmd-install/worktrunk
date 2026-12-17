@@ -14,11 +14,11 @@ x install worktrunk
 
 ## Code insight
 
-Total: **231,222** lines of code across **341** files in the top 5 languages.
+Total: **231,168** lines of code across **341** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 206,701 | 20,327 | 25,679 | 306 |
+| Rust | 206,647 | 20,324 | 25,678 | 306 |
 | Json | 14,969 | 0 | 0 | 13 |
 | JavaScript | 3,145 | 76 | 215 | 13 |
 | Python | 2,787 | 293 | 423 | 7 |
@@ -33,27 +33,27 @@ Total: **231,222** lines of code across **341** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.85.1` (2026-12-13)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 13,052 · **Forks**: 535 · **Open issues**: 845 · **Contributors**: 99
+- **Stars**: 13,063 · **Forks**: 535 · **Open issues**: 846 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 3967 · **Open PRs**: 4 · **Closed issues**: 825 · **Open issues**: 20 · **Commits**: 5854
+- **Releases**: 157 · **Merged PRs**: 3970 · **Open PRs**: 4 · **Closed issues**: 827 · **Open issues**: 19 · **Commits**: 5857
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 267 | 2 | 62 | 6 | 254 |
-| last60d | 2026-10-17 | 5 | 479 | 3 | 145 | 7 | 466 |
-| 90d | 2026-09-17 | 7 | 722 | 3 | 191 | 10 | 702 |
-| last180d | 2026-06-19 | 27 | 1522 | 3 | 371 | 12 | 1503 |
-| 360d | 2025-12-21 | 100 | 3720 | 4 | 821 | 20 | 4003 |
-| last720d | 2024-12-26 | 100 | 3967 | 4 | 825 | 20 | 5854 |
+| 30d | 2026-11-17 | 3 | 266 | 2 | 64 | 5 | 257 |
+| last60d | 2026-10-18 | 5 | 477 | 3 | 146 | 6 | 469 |
+| 90d | 2026-09-18 | 7 | 718 | 3 | 193 | 9 | 705 |
+| last180d | 2026-06-20 | 27 | 1516 | 3 | 371 | 11 | 1506 |
+| 360d | 2025-12-22 | 100 | 3719 | 4 | 823 | 19 | 4006 |
+| last720d | 2024-12-27 | 100 | 3970 | 4 | 827 | 19 | 5857 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for worktrunk lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:10:25Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:45:13Z._
