@@ -38,7 +38,7 @@ Total: **231,168** lines of code across **341** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,063 · **Forks**: 535 · **Open issues**: 846 · **Contributors**: 99
+- **Stars**: 13,072 · **Forks**: 536 · **Open issues**: 846 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **231,168** lines of code across **341** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 266 | 2 | 64 | 5 | 257 |
-| last60d | 2026-10-18 | 5 | 477 | 3 | 146 | 6 | 469 |
-| 90d | 2026-09-18 | 7 | 718 | 3 | 193 | 9 | 705 |
-| last180d | 2026-06-20 | 27 | 1516 | 3 | 371 | 11 | 1506 |
-| 360d | 2025-12-22 | 100 | 3719 | 4 | 823 | 19 | 4006 |
-| last720d | 2024-12-27 | 100 | 3970 | 4 | 827 | 19 | 5857 |
+| 30d | 2026-11-18 | 3 | 260 | 2 | 61 | 5 | 257 |
+| last60d | 2026-10-19 | 5 | 473 | 3 | 142 | 6 | 469 |
+| 90d | 2026-09-19 | 7 | 715 | 3 | 192 | 9 | 705 |
+| last180d | 2026-06-21 | 27 | 1512 | 3 | 370 | 11 | 1506 |
+| 360d | 2025-12-23 | 100 | 3719 | 4 | 823 | 19 | 4006 |
+| last720d | 2024-12-28 | 100 | 3970 | 4 | 827 | 19 | 5857 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for worktrunk lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:45:13Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:17:38Z._
