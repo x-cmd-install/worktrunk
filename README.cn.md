@@ -14,11 +14,11 @@ x install worktrunk
 
 ## 代码洞察
 
-合计: **230,652** 行代码（覆盖前 5 种语言、共 **340** 个文件）。
+合计: **231,271** 行代码（覆盖前 5 种语言、共 **341** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 206,769 | 20,111 | 25,566 | 305 |
+| Rust | 207,388 | 20,136 | 25,634 | 306 |
 | Json | 14,278 | 0 | 0 | 13 |
 | JavaScript | 3,146 | 76 | 215 | 13 |
 | Python | 2,834 | 297 | 434 | 7 |
@@ -32,51 +32,51 @@ x install worktrunk
 
 ## 发布
 
-- **最新版本**: `v0.85.1` (2026-12-13)
-- **最近提交**: 2026-12-30
+- **最新版本**: `v0.86.0` (2026-12-30)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 13,192 · **Fork**: 548 · **开放 issue**: 870 · **贡献者**: 100
+- **Star**: 13,207 · **Fork**: 554 · **开放 issue**: 873 · **贡献者**: 101
 
 ## 累计统计
 
-- **发布数**: 157 · **已合并 PR**: 4082 · **开放 PR**: 6 · **已关闭 issue**: 847 · **开放 issue**: 23 · **提交数**: 5969
+- **发布数**: 158 · **已合并 PR**: 4091 · **开放 PR**: 8 · **已关闭 issue**: 850 · **开放 issue**: 23 · **提交数**: 5978
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 270 | 4 | 61 | 9 | 266 |
-| last60d | 2026-10-31 | 4 | 504 | 6 | 135 | 10 | 484 |
-| 90d | 2026-10-01 | 5 | 711 | 6 | 191 | 11 | 700 |
-| last180d | 2026-07-03 | 22 | 1452 | 6 | 364 | 15 | 1448 |
-| 360d | 2026-01-04 | 100 | 3709 | 7 | 831 | 23 | 3804 |
-| last720d | 2025-01-09 | 100 | 4081 | 7 | 847 | 23 | 5969 |
+| 30d | 2026-12-01 | 3 | 278 | 5 | 63 | 8 | 275 |
+| last60d | 2026-11-01 | 5 | 511 | 7 | 135 | 10 | 493 |
+| 90d | 2026-10-02 | 6 | 706 | 7 | 192 | 11 | 709 |
+| last180d | 2026-07-04 | 23 | 1459 | 7 | 366 | 15 | 1457 |
+| 360d | 2026-01-05 | 100 | 3703 | 8 | 834 | 23 | 3813 |
+| last720d | 2025-01-10 | 100 | 4091 | 8 | 850 | 23 | 5978 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dist-manifest.json](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/dist-manifest.json) | 41.2 KiB | `other` |
-| [packslip.sigstore.json](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/packslip.sigstore.json) | 16.7 KiB | `other` |
-| [sha256.sum](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/sha256.sum) | 610 B | `other` |
-| [source.tar.gz](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/source.tar.gz) | 4.1 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/source.tar.gz.sha256) | 81 B | `other` |
-| [worktrunk-aarch64-apple-darwin.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz) | 6.6 MiB | `native/darwin/arm64` |
-| [worktrunk-aarch64-apple-darwin.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-apple-darwin.tar.xz.sha256) | 105 B | `native/darwin/arm64` |
-| [worktrunk-aarch64-unknown-linux-musl.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-unknown-linux-musl.tar.xz) | 7.3 MiB | `native/linux/arm64/musl` |
-| [worktrunk-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-aarch64-unknown-linux-musl.tar.xz.sha256) | 111 B | `native/linux/arm64/musl` |
-| [worktrunk-installer.ps1](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-installer.ps1) | 20.9 KiB | `other` |
-| [worktrunk-installer.sh](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-installer.sh) | 52.2 KiB | `other` |
-| [worktrunk-x86_64-apple-darwin.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-apple-darwin.tar.xz) | 7.2 MiB | `native/darwin/x64` |
-| [worktrunk-x86_64-apple-darwin.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-apple-darwin.tar.xz.sha256) | 104 B | `native/darwin/x64` |
-| [worktrunk-x86_64-pc-windows-msvc.zip](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip) | 17.5 MiB | `native/win/x64` |
-| [worktrunk-x86_64-pc-windows-msvc.zip.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip.sha256) | 103 B | `native/win/x64` |
-| [worktrunk-x86_64-unknown-linux-musl.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-unknown-linux-musl.tar.xz) | 8.2 MiB | `native/linux/x64/musl` |
-| [worktrunk-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-unknown-linux-musl.tar.xz.sha256) | 110 B | `native/linux/x64/musl` |
-| [wt.rb](https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/wt.rb) | 2.6 KiB | `other` |
+| [dist-manifest.json](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/dist-manifest.json) | 60.5 KiB | `other` |
+| [packslip.sigstore.json](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/packslip.sigstore.json) | 20.0 KiB | `other` |
+| [sha256.sum](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/sha256.sum) | 610 B | `other` |
+| [source.tar.gz](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/source.tar.gz) | 4.1 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/source.tar.gz.sha256) | 81 B | `other` |
+| [worktrunk-aarch64-apple-darwin.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-apple-darwin.tar.xz) | 6.7 MiB | `native/darwin/arm64` |
+| [worktrunk-aarch64-apple-darwin.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-apple-darwin.tar.xz.sha256) | 105 B | `native/darwin/arm64` |
+| [worktrunk-aarch64-unknown-linux-musl.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-unknown-linux-musl.tar.xz) | 7.4 MiB | `native/linux/arm64/musl` |
+| [worktrunk-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-aarch64-unknown-linux-musl.tar.xz.sha256) | 111 B | `native/linux/arm64/musl` |
+| [worktrunk-installer.ps1](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-installer.ps1) | 20.9 KiB | `other` |
+| [worktrunk-installer.sh](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-installer.sh) | 52.2 KiB | `other` |
+| [worktrunk-x86_64-apple-darwin.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-apple-darwin.tar.xz) | 7.2 MiB | `native/darwin/x64` |
+| [worktrunk-x86_64-apple-darwin.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-apple-darwin.tar.xz.sha256) | 104 B | `native/darwin/x64` |
+| [worktrunk-x86_64-pc-windows-msvc.zip](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-pc-windows-msvc.zip) | 17.8 MiB | `native/win/x64` |
+| [worktrunk-x86_64-pc-windows-msvc.zip.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-pc-windows-msvc.zip.sha256) | 103 B | `native/win/x64` |
+| [worktrunk-x86_64-unknown-linux-musl.tar.xz](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-unknown-linux-musl.tar.xz) | 8.3 MiB | `native/linux/x64/musl` |
+| [worktrunk-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/worktrunk-x86_64-unknown-linux-musl.tar.xz.sha256) | 110 B | `native/linux/x64/musl` |
+| [wt.rb](https://github.com/max-sixty/worktrunk/releases/download/v0.86.0/wt.rb) | 2.6 KiB | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ worktrunk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:24:56Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:32:28Z._
